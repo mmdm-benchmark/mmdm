@@ -3,6 +3,7 @@
 <h1 align="center">MMDM: Measuring Massive Multitask Decision Making</h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2611.14309">📄 Paper</a> ·
   <a href="https://mmdm-benchmark.github.io">🌐 Homepage</a> ·
   <a href="https://huggingface.co/datasets/shenjunhao/mmdm">🤗 Dataset</a> ·
   <a href="https://mmdm-benchmark.github.io/#leaderboard">🏆 Leaderboard</a>
